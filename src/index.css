@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hero-slate: #666A6C;
+  --color-charcoal: #1C1D20;
+  --color-charcoal-soft: #2B2D31;
+  --color-cobalt: #455CE9;
+  --color-cobalt-hover: #334BD3;
+  --color-paper: #FFFFFF;
+  --color-cool-surface: #F4F5F6;
+  --color-ink: #1C1D20;
+  --color-muted: #6B6E73;
+  --color-hairline: #D9DADC;
+  --color-dark-hairline: #34363B;
+  --color-dark-muted: #9BA0A6;
+
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* Optional Display Preferences managed via Language & Display Settings */
+html.high-contrast-focus *:focus-visible {
+  outline: 3px solid #455CE9 !important;
+  outline-offset: 3px !important;
+}
+
+html.density-compact section {
+  padding-top: 2.25rem;
+  padding-bottom: 3rem;
+}
